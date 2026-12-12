@@ -4,9 +4,9 @@ A console-based **Hangman** game and file-based test runner in Java.
 
 ## Project Links
 
-[ **Presentation**
-](https://docs.google.com/presentation/d/1iAZJEUa0AC9X4C-QTa4qZrLTPInfRtcQCBE80cHo_Fg/edit?slide=id.p1#slide=id.p1)
-- **Video Walkthrough (20 min):** `[Add video link]`
+- [ **Presentation**
+](https://docs.google.com/presentation/d/1eBDTSnKNLjzOg9TSs7F-uqogegv368ua_1P-Bc7qk3k/edit?slide=id.p1#slide=id.p1)
+- [ **Video Walkthrough**](https://drive.google.com/file/d/1G-vrzypKu4BwAmF7ldjLrBjnimYh5kmE/view?usp=drive_link)
 
 ## Overview
 
