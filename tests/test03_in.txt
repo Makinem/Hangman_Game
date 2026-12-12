@@ -1,0 +1,7 @@
+LOOP
+A
+B
+C
+D
+E
+F
