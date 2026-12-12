@@ -4,7 +4,7 @@ A console-based **Hangman** game and file-based test runner in Java.
 
 ## Project Links
 
-[- **Presentation**
+[ **Presentation**
 ](https://docs.google.com/presentation/d/1iAZJEUa0AC9X4C-QTa4qZrLTPInfRtcQCBE80cHo_Fg/edit?slide=id.p1#slide=id.p1)
 - **Video Walkthrough (20 min):** `[Add video link]`
 
@@ -29,9 +29,9 @@ A console-based **Hangman** game and file-based test runner in Java.
 
 ## Test Cases
 
-Ten test cases are stored in the '[tests/]'(tests/) directory (`test01_in.txt`–`test10_in.txt` and `test01_out.txt`–`test10_out.txt`), covering normal wins, last-attempt wins, losses, repeated letters in a word, duplicate guesses, spaces/case differences, invalid characters, multi-letter input, and a one-letter word.
+Ten test cases are stored in the [tests](tests) directory (`test01_in.txt`–`test10_in.txt` and `test01_out.txt`–`test10_out.txt`), covering normal wins, last-attempt wins, losses, repeated letters in a word, duplicate guesses, spaces/case differences, invalid characters, multi-letter input, and a one-letter word.
 
 ## Screenshots
 
-- **Interactive Game:** `![Interactive Hangman gameplay in console]![img.png](img.png)`
-- **Test Runner Output:** `![Automated test suite passing 10/10 tests](screenshots/tests.png)`
+- **Interactive Game:** ![Interactive Hangman gameplay in console]![play_game.png](Screenshots/play_game.png)
+- **Test Runner Output:** ![Automated test suite passing 10/10 tests]![tests.png](Screenshots/tests.png)
