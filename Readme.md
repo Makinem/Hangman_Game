@@ -29,7 +29,7 @@ A console-based **Hangman** game and file-based test runner in Java.
 
 ## Test Cases
 
-Ten test cases are stored in the [`tests/`](tests/) directory (`test01_in.txt`–`test10_in.txt` and `test01_out.txt`–`test10_out.txt`), covering normal wins, last-attempt wins, losses, repeated letters in a word, duplicate guesses, spaces/case differences, invalid characters, multi-letter input, and a one-letter word.
+Ten test cases are stored in the [tests/](tests/) directory (`test01_in.txt`–`test10_in.txt` and `test01_out.txt`–`test10_out.txt`), covering normal wins, last-attempt wins, losses, repeated letters in a word, duplicate guesses, spaces/case differences, invalid characters, multi-letter input, and a one-letter word.
 
 ## Screenshots
 
